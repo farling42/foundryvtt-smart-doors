@@ -2,39 +2,41 @@
 	"smart-doors": {
 		"keybindings": {
 			"toggleSecretDoor": {
-				"name": "Przełącznik sekretnych drzwi",
-				"hint": "Przytrzymując klawisz i klikając na drzwiach przełączasz typ między normalnymi i sekretnymi drzwiami."
+				"name": "Przełącz między zwykłymi a sekretnymi drzwiami",
+				"hint": "Przytrzymaj ten klawisz i kliknij drzwi, aby zmienić je ze zwykłych na sekretne lub odwrotnie."
 			}
 		},
 		"settings": {
 			"doorControlSizeFactor": {
-				"name": "Współczynnik wielkości drzwi",
-				"hint": "Określa, o jaki współczynnik powinien być skalowany rozmiar ikon sterowania drzwiami."
+				"name": "Skala ikon sterowania drzwiami",
+				"hint": "Określa, ile razy powiększyć ikony sterowania drzwiami."
 			},
 			"highlightSecretDoors": {
-				"name": "Barwienie sekretnych drzwi",
-				"hint": "Pomaluj sekretne drzwi na inny kolor na ekranie GM, aby odróżnić je od zwykłych drzwi."
+				"name": "Wyróżnij sekretne drzwi kolorem",
+				"hint": "Na ekranie MG oznacz sekretne drzwi innym kolorem, aby odróżnić je od zwykłych."
 			},
 			"lockedDoorAlert": {
-				"name": "Alarm o zablokowanych drzwiach",
-				"hint": "Wysyła wiadomość na czacie, gdy gracz próbował otworzyć zablokowane drzwi."
+				"name": "Powiadomienie o zamkniętych drzwiach",
+				"hint": "Wyślij wiadomość na czacie, gdy gracz spróbuje otworzyć drzwi zamknięte na klucz."
 			},
 			"synchronizedDoors": {
-				"name": "Drzwi zsynchronizowane",
-				"hint": "Synchronizacja stanu wielu drzwi."
+				"name": "Synchronizacja drzwi",
+				"hint": "Synchronizuj stan wielu drzwi."
 			}
 		},
 		"ui": {
-			"lockedDoorAlert": "Próbowałem otworzyć zamknięte drzwi",
+			"lockedDoorAlert": "Próba otwarcia drzwi zamkniętych na klucz",
 			"messages": {
-				"migrationDone": "Smart Doors pomyślnie zmigrował do wersji {version}.",
-				"migrating": "Migracja Smart Doors do wersji {wersja}. Proszę nie zamykać aplikacji.",
-				"unknownVersion": "Migracja Smart Doors nie powiodła się z błędem: Unknown Version {version}. Proszę zgłosić to do trackera problemów Smart Doors. Aby zapobiec możliwej utracie danych, nie używaj tej wtyczki, dopóki ten błąd nie zostanie naprawiony."
+				"migrationDone": "Zakończono migrację modułu Smart Doors do wersji {version}.",
+				"migrating": "Trwa migracja modułu Smart Doors do wersji {version}. Nie zamykaj aplikacji.",
+				"unknownVersion": "Migracja modułu Smart Doors nie powiodła się. Nieznana wersja {version}. Zgłoś ten błąd w systemie zgłoszeń Smart Doors. Aby uniknąć utraty danych, nie używaj modułu do czasu usunięcia błędu."
 			},
 			"synchronizedDoors": {
-				"description": "Zmiany stanu drzwi w tej samej grupie synchronizacyjnej będą synchronizowane na wszystkich scenach. Pozostawić puste, aby wyłączyć synchronizację dla tych drzwi.",
+				"description": "Zmiana stanu jednych drzwi obejmie wszystkie drzwi z tej samej grupy, także na innych scenach. Pozostaw to pole puste, aby wyłączyć synchronizację tych drzwi.",
 				"groupName": "Grupa synchronizacji",
-				"synchronizeSecretStatus": "Synchronizacja sekretnego statusu"
+				"synchronizeSecretStatus": "Synchronizuj oznaczenie drzwi jako sekretnych",
+				"groupNameShort": "Grupa",
+				"synchronizeSecretStatusShort": "Synchr. ukrycia"
 			}
 		}
 	}
